@@ -15,6 +15,6 @@
   },
   "homepage": "https://github.com/steadybit/instana-maintenance-window#readme",
   "dependencies": {
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   }
 }
